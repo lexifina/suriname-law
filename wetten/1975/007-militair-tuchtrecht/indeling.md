@@ -1,0 +1,23 @@
+# Indeling
+
+- PARAGRAAF  2
+- PARAGRAAF  3
+- HOOFDSTUK  II
+- PARAGRAAF  1
+- PARAGRAAF  2
+- PARAGRAAF  3
+- PARAGRAAF  4
+- HOOFDSTUK  III
+- PARAGRAAF  1
+- PARAGRAAF 2
+- PARAGRAAF  3
+- Hoofdstuk I Materieel Tuchtrecht.
+- Paragraaf  2. Tuchtrechtelijke strafbaarheid.
+- Paragraaf  3. Tuchtrechtelijke straffen.
+- Hoofdstuk II Tuchtprocesrecht.
+- Paragraaf  1. Strafbevoegdheid.
+- Paragraaf  2. Het tuchtproces.
+- Hoofdstuk III Bijzondere bepalingen.
+- Paragraaf  1. Grensgebied tussen straf- en tuchtrecht.
+- Paragraaf  2. Toepasselijkheid op krijgsgevangenen.
+- Paragraaf  3. Slotbepalingen.
