@@ -1,0 +1,38 @@
+# Indeling
+
+- TITEL I
+- TITEL II
+- TITEL III
+- TITEL IV
+- TITEL V
+- TWEEDE BOEK
+- TITEL I
+- TITEL II
+- TITEL III
+- TITEL IV
+- TITEL V
+- TITEL VI
+- TITEL VII
+- TITEL VIII
+- TITEL IX
+- TITEL X
+- TITEL XI
+- DERDE BOEK
+- TITEL I
+- TITEL II
+- TITEL III
+- TITEL VI
+- TITEL V
+- Titel I Omvang van de werking der strafwet.
+- Titel II Straffen.
+- Titel I Misdrijven tegen de veiligheid van de Staat.
+- Titel VI Dienstweigering.
+- Titel VII Militaire ambtsmisdrijven.
+- Titel VIII Misdrijven tegen de openbare orde.
+- Titel IX Misdrijven tegen de persoon.
+- Titel X Misdrijven met betrekking tot goederen.
+- Titel XI Verkeersmisdrijven.
+- Titel II Schending van het dienstbevel.
+- Titel III Militair ambtsovertreding.
+- Titel IV Feiten strafbaar gesteld in buitenlandse wet.
+- Titel V Verkeersovertredingen.
