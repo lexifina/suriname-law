@@ -1,0 +1,31 @@
+# Aanhef
+
+1996 STAATSBLAD VAH DE REPUBLIEK SURINAME No.67 BESCHIKKING VAN DE MINISTER VAN HANDEL EN INDUSTRIE VAN 13 SEPTEMBER 1996 No.3865, HOUDENDE VASTSTELLING VAN NORMEN MET BETREKKING TOT OPLEIDING, VAKBEKWAAMHEID EN ONAFHANKE￾LIJKHEID IN VERBANO MET DE UITOEFENING VAN HET BEROEP VAN RAADGEVEND INGENIEUR. DE MINISTER VAN HANDEL EN INDUSTRIE, Gehoord de Wnd. Directeur van Handel en Industrie. GELET OP:
+
+1. artikel 6 van bet "Decreet Vergunningen Bedrijven en Beroepen" (S.B.1981 no.145);
+
+2. het "Besluit Vergunningplichtige' Bedrijven en Beroepen" (S.B.l981 no.l47, zoals laatstelijk gewijzigd bij S.B.l993 no.Sl). Overwegende, dat ter uitvoering van bet bepaalde in artikel 6 van het Decreet Vergunningen Bedrijven en Beroepen (S.B.l981 no.l45), bet noodzakelijk is om normen m.b.t. op￾leiding, vakbekwaamheid en onafhankelijkheid vast te stellen in verband met de uitoefening van bet beroep van Raadgevend Ingenieur. HEEFT BESLOTEN:
+
+I. Vast te stellen dat ter verkrijging van een vergunning tot de uitoefening van bet beroep van Raadgevend Ingenieur bet voor vergunninghouder vereist is om aan de onder a t/m g genoemde voorwaarden te voldoen:
+
+a. bet bezit van een ingenieursdiploma, verkregen aan een erkende universiteit of hogeschool of de graad van "Master of Science" van een erkende instelling, in bet vakgebied, waarin deze werkzaam zal zijn, alsmede 3 (drie) jaren prak￾tische (Adviseurs)ervaring hebben opgedaan in bet betreffende vakgebied bij een gerenomeerd Ingenieursbureau, een en ander ter beoordeling door een commissie, die zal bestaan uit een drietal vertegenwoordigers van de Overheid en een die aange￾wezen is door de Orde van Raadgevende Ingenieurs in Suriname (ORIS) of bet bezit van een diploma verkregen aan een opleiding ten￾minste op bet niveau van HBO of de Graad van "Bachelor of Science",alsmede 5 (vijf) jaren praktische ervaring te hebben opgedaan in bet betreffende vakgebied bij een gerenomeerd ingenieursbureau. Een en ander ter beoordeling door een commissie, die zal be￾staan uit een drietal vertegenwoordigers van de Overheid en e'n die aangewezen is door de Orde van Raadgevende Ingenieurs in Suriname (ORIS).
+
+b. Raadgevende ingenieurs zullen werkzaam kunn~n zijn in de volgende vakgebieden:
+
+Bouw- en Waterbouwkunde Warmte, Luchtbehandelings- en Sanitaire techniek Werktuigbouwkunde Electrotechniek Scheepsbouwkunde Akoestiek 1996 Bouwfysica Electro-akoestiek Trillingstechniek -3- No.67 Constructies, funderingstechniek, grondmechanisme en bydrologiscbe vraagstukken in samenwerking met Arcbi￾tekten Landbouw, Veeteelt, Visserij en Bosbouw
+
+c. Bij bet uitoefenen van bet beroep van Raadgevend Ingenieur zal deze enkel en aileen de belangen van zijn Opdracbtgever bebartigen. Hij zal de aan hem opgedragen taken naar beste kunnen ver￾vullen, om zo de status en de reputatie van bet beroep hoog te bouden. d~ De Raadgevend Ingenieur zal gebeel onafbankelijk moeten zijn van activiteiten van bijvoorbeeld Aannemers, Fabrikanten en Leveranciers, en zal nimmer enige gunst van hen mogen ont￾vangen, waardoor de onpartijdigheid van beslissingen met betrekking tot de belangen van de opdrachtgever zou kunnen worden beinvloed. Tevens zal hij geen enkele binding mogen bebben met welk Bedrijf of met welke instelling dan ook, die zijn werk als onafhankelijk Adviseur zal kunnen ondermijnen.
+
+e. De ~ a t/m b genoemde Regelingen gelden in principe voor Raadgevende Ingenieurs, die het betreffende beroep uit￾oefenen in de vorm van een eenmanszaak t.w. bet Raadgevend Ingenieursbureau. Indien het beroep van Raadgevend Ingenieur in vereniging wordt uitgeoefend door meerdere personen, dan gelden de volgende nadere bepalingen voor deze Raadgevende Ingenieursbureau's:
+
+indien bet "Raadgevend Ingenieursbureau" in de vorm van een "Maatschap" werkt, dan zullen alle deelnemende maten afzonderlijk dienen te voldoen aan de hiervoren genoemde voorwaarden a t/m f. indien bet "Raadgevend Ingenieursbureau" wordt geHx￾ploiteerd in de vorm van een "Naamloze Vennootscbap" zal een gekwalificeerde meerderbeid van de deelnemers(aan￾deelbouders) van de Naamloze Vennootschap(NV) moeten voldoen aan de hierboven genoemde voorwaarden onder a t/m e. de dagelijkse leiding van de Maatschap of van de Naam￾loze Vennootschap(N.V.) zal tevens in banden moeten Z1Jn van een Raadgevend Ingenieur (Consultant) die vol￾doet aan de onder a t/m f gestelde voorwaarden.
+
+f. Raadgevende Ingenieurs en/of Ingenieursbureau's, die in Suriname werkzaamheden verrichten, moeten geregistreerd worden in een speciaal Register, dat door de commissie, zoals genoemd onder a zal worden bebeerd.
+
+g. Buitenlandse Raadgevende Ingenieurs en/of Raadgevende Ingenieursbureau's dienen zich te laten registreren voor tijdelijke inzet in het Register voornoemd en moeten daarvoor overleggen:
+
+1. 2. 3. 4. bescbeiden, waaruit blijkt dat hij voldoet aan de quali￾ficaties voor Raadgevend Ingenieur of Raadgevend Ingenieursbureau in bet land van oorsprong, en bescheiden, waaruit blijkt dat hij voldoet aan de quali￾ficaties voor Raadgevend Ingenieur of Raadgevend Ingenieursbureau in Suriname, met opgave van:
+
+de aard van het project en de in Suriname te ver~ichten werkzaamheden, en de periode van inzet in Suriname. II. Te bepalen dat de Minister van Handel en Industrie, in zeer bijzondere gevallen terzake bet vereiste in paragraaf I, ontbeffing kan verlenen, na advies bieromtrent te hebben in￾gewonnen van zowel bet vakministerie als van de in paragraaf I onder a genoemd~ commissie. III. Voorts te bepalen dat deze bescbikking, welke in het Staatsblad en het Advertentieblad van de Republiek Suriname zal-worden bekend gemaakt, in werking treedt met ingang van de dag volgende op die van baar bekendmaking. IV. Van deze beschikking afschrift te zenden aan alle Ministers, de Direkteur van Binnenlandse Zaken(in duplo), de Direkteur van Handel en Industrie, de Direkteur van Openbare Werken, Direktoraat Bouwkundige Werken en Dienstverlening, de Onderdirekteur Bouwkundige Werken, de CoHrdinator Industrie, het Hoofd van de Afdeling Bedrijfsvergunningen en de Orde van Raadgevende Ingenieurs in Suriname. Paramaribo, 13 september 1996,
+
+R. RANDJIETSINGH. Gegeven te Paramaribo, de 18e december 1996, De Minister van Binnenlandse Zaken, S.W. KERTOIDJOJO.
