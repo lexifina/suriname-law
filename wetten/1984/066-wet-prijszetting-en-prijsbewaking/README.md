@@ -1,0 +1,31 @@
+# Wet Prijszetting en Prijsbewaking
+
+DECREET van 4 september 1984, houdende vaststel- ling van nieuwe wettelijke regels met betrekking tot de prijzen en de winstmarges van goederen, diensten en huren of groepen van goederen, diensten en huren (Decreet Prijszetting en Prijs- bewaking”).
+
+Bron: https://www.sris.sr/wp-content/uploads/2020/03/SB-1984-No-66-Decreet-Prijszetting-en-Prijsbewaking.pdf (S.B. 1984 no. 66; eigen OCR (Tesseract 5.4, Nederlands), niet gecorrigeerd: lees het origineel).
+
+In werking: 1984-09-04 (no closing article: day of afkondiging (Grondwet art. 80 lid 1)).
+
+| Bestand | Artikel |
+| --- | --- |
+| [aanhef](aanhef.md) | Aanhef |
+| [art-0001](art-0001.md) | Artikel 1 |
+| [art-0002](art-0002.md) | Artikel 2 |
+| [art-0003](art-0003.md) | Artikel 3 |
+| [art-0004](art-0004.md) | Artikel 4 |
+| [art-0005](art-0005.md) | Artikel 5 |
+| [art-0006](art-0006.md) | Artikel 6 |
+| [art-0007](art-0007.md) | Artikel 7 |
+| [art-0008](art-0008.md) | Artikel 8 |
+| [art-0009](art-0009.md) | Artikel 9 |
+| [art-0010](art-0010.md) | Artikel 10 |
+| [art-0011](art-0011.md) | Artikel 11 |
+| [art-0012](art-0012.md) | Artikel 12 |
+| [art-0013](art-0013.md) | Artikel 13 |
+| [art-0014](art-0014.md) | Artikel 14 |
+| [art-0015](art-0015.md) | Artikel 15 |
+| [art-0016](art-0016.md) | Artikel 16 |
+| [art-0017](art-0017.md) | Artikel 17 |
+| [art-0018](art-0018.md) | Artikel 18 |
+| [art-0019](art-0019.md) | Artikel 19 |
+| [art-0020](art-0020.md) | Artikel 20 |
