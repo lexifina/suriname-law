@@ -1,0 +1,24 @@
+# Indeling
+
+- TWEEDE AFDELING
+- DERDE AFDELING
+- VIERDE AFDELING
+- VIJFDE AFDELING
+- ZESDE AFDELING
+- ZEVENDE AFDELING
+- ACHTSTE AFDELING
+- NEGENDE AFDELING
+- TIENDE AFDELING
+- TITEL II
+- EERSTE AFDELING
+- TWEEDE AFDELING
+- DERDE AFDELING
+- TITEL III
+- Titel I Van Faillissement
+- §1 Van de rechter-commissaris Artt. 60-63
+- §2 Van de curator Artt. 64-69
+- §3 Van de commissie uit de schuldeisers Artt. 70-75
+- §4 Van de vergadering van schuldeisers Artt. 76-80
+- §5 Van de rechterlijke beschikkingen Art. 81
+- Titel II Van Surséance Van Betaling
+- Titel III Wijzigingsbepalingen Artt. 271-274
