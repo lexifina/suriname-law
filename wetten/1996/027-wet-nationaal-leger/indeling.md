@@ -1,0 +1,8 @@
+# Indeling
+
+- HOOFDSTUK 2
+- HOOFDSTUK 3
+- HOOFDSTUK 4
+- HOOFDSTUK 5
+- HOOFDSTUK 6
+- Hoofdstuk 7
