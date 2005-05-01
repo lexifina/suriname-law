@@ -1,12 +1,12 @@
-# Wet op stichtingen
+# Wet Op Stichtingen
 
 WET van 19 juli 1968, houdende wettelijke regeling van stichtingen (G.B. 1968 no. 74), gelijk zij luidt na de daarin aangebrachte wijzigingen bij G.B. 1970 no. 81, S.B. 1983 no. 1.
 
-Geconsolideerde tekst van SRiS (sris.sr), bijgewerkt tot en met S.B. 1983 no. 1.
+Geconsolideerde tekst van De Nationale Assemblée (dna.sr), bijgewerkt tot en met G.B. 1968 no. 74.
 
-Bron: https://www.sris.sr/wp-content/uploads/2017/11/7.wet_op_stichtingen.pdf (G.B. 1968 no. 74; tekstlaag van de PDF).
+Bron: https://www.dna.sr/media/twjew2do/wet_op_stichtingen.pdf (G.B. 1968 no. 74; tekstlaag van de PDF).
 
-In werking: 1983-01-05 (in force day of S.B. 1983 no. 1, the last amending act the consolidation names (day after afkondiging (own text))).
+In werking: 2005-05-01 (as at 2005-05-01, the day De Nationale Assemblée made this consolidation (PDF creation date; dna.sr list "Geldende teksten t/m 2005"): the in-force day of G.B. 1968 no. 74 cannot be read (that act is not online with a text layer), and the sris.sr listing has no later amendment of this law up to that day).
 
 | Bestand | Artikel |
 | --- | --- |
