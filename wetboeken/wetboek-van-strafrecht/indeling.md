@@ -1,17 +1,19 @@
 # Indeling
 
 - Boek.
-- Boek en Titel IX van het Derde Boek.
 - TITEL II
+- TITEL IIA
 - EERSTE AFDELING
 - TWEEDE AFDELING
 - TITEL III
+- TITEL IIIa
 - TITEL IV
 - TITEL V
 - TITEL VI
 - TITEL VII
 - TITEL VIII
 - TITEL IX
+- TITEL X
 - TWEEDE BOEK
 - TITEL I
 - TITEL II
@@ -26,7 +28,7 @@
 - TITEL XI
 - TITEL XII
 - TITEL XIII
-- TITEL XIV
+- TITEL  XIV
 - TITEL XV
 - TITEL XVI
 - TITEL XVII
@@ -39,13 +41,13 @@
 - TITEL XXIV
 - TITEL XXV
 - TITEL XXVI
+- TITEL XXVIa
 - TITEL XXVII
 - TITEL XXVIII
 - TITEL XXIX
 - TITEL XXX
-- TITEL XXXI
 - DERDE BOEK
-- TITEL I
+- TITEL   I
 - TITEL II
 - TITEL III
 - TITEL IV
@@ -54,21 +56,4 @@
 - TITEL VII
 - TITEL VIII
 - TITEL IX
-- EERSTE BOEK
-- Titel IX Betekenis van sommige in het Wetboek voorkomende
-- TWEEDE BOEK
-- Titel VI Tweegevecht………………………………………........ Artt. 202-206
-- Titel VII Misdrijven waardoor de algemene veiligheid van
-- Titel IX Meineed……………………………………................... Art. 259
-- Titel XVI Belediging…………………………………………….. Artt. 320-331
-- Titel XVII Schending van geheimen……………………………… Artt. 332-333
-- Titel XX Mishandeling…………………………………………. Artt. 360-366
-- Titel XXI Veroorzaken van de dood of van lichamelijk letsel
-- Titel XXIV Verduistering…………………………………………. Artt. 381-385
-- Titel XXV Bedrog………………………………………………… Artt. 386-402
-- Titel XXVIII Ambtsmisdrijven……………………………………….. Artt. 421-443
-- Titel XXX Begunstiging……………………………………………. Artt. 480-486
-- Titel XXXI Bepalingen over herhaling van misdrijf aan
-- DERDE BOEK
-- Titel I Overtredingen betreffende de algemene veiligheid
-- Titel VIII Ambtsovertredingen…………………………………… Artt. 547-554
+- TITEL X
