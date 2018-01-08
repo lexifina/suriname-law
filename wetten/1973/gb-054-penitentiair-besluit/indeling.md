@@ -1,0 +1,31 @@
+# Indeling
+
+- HOOFDSTUK  II
+- PARAGRAAF  1
+- PARAGRAAF  2
+- PARAGRAAF  3
+- HOOFDSTUK III
+- PARAGRAAF  1
+- PARAGRAAF  2
+- EERSTE KLASSE
+- TWEEDE KLASSE
+- DERDE KLASSE
+- VIERDE KLASSE
+- PARAGRAAF  3
+- PARAGRAAF  4
+- Paragraaf  5
+- Paragraaf  6
+- HOOFDSTUK  IV
+- HOOFDSTUK  I
+- HOOFDSTUK  II
+- Paragraaf  I
+- Paragraaf  2
+- Paragraaf  3
+- HOOFDSTUK  III
+- Paragraaf  1 Opneming in Inrichtingen
+- Paragraaf  2 Indeling in Klassen
+- Paragraaf  3 Orde en Tucht
+- Paragraaf  4 Arbeid en Onderwijs
+- Paragraaf  5 Geneeskundige Verzorging
+- Paragraaf  6 Andere Voorschriften
+- HOOFDSTUK  IV
