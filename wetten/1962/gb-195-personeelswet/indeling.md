@@ -1,0 +1,34 @@
+# Indeling
+
+- TWEEDE HOOFDSTUK
+- TITEL I
+- TITEL II
+- DERDE HOOFDSTUK
+- TITEL I
+- TITEL II
+- TITEL III
+- VIERDE HOOFDSTUK
+- VIJFDE HOOFDSTUK
+- Titel l
+- TITEL II
+- TITEL III
+- TITEL IV
+- ZESDE HOOFDSTUK
+- ZEVENDE HOOFDSTUK
+- ZESDE AFDELING B
+- EERSTE HOOFDSTUK
+- TWEEDE HOOFDSTUK
+- Titel I Aanstelling en arbeidsovereenkomst
+- Titel II Mutaties in dienstverband
+- DERDE HOOFDSTUK
+- Titel I Rechten van landsdienaren
+- Titel II Plichten van landsdienaren
+- Titel III Vrijstelling van dienst, verlof en non-activiteit
+- VIERDE HOOFDSTUK
+- VIJFDE HOOFDSTUK
+- Titel I Schorsing
+- Titel II Ontslag
+- Titel III Overlijden en verstrijken van termijn
+- Titel IV Wachtgeld
+- ZESDE HOOFDSTUK
+- ZEVENDE HOOFDSTUK
