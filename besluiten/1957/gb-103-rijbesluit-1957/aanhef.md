@@ -1,0 +1,3 @@
+# Aanhef
+
+1 STAATSBESLUIT van 23 november 1957, ter uitvoering van de artikelen 3, 8 en 11 van de Rijwet 19161 (G.B. 1957 no. 103), gelijk het luidt na de daarin aangebrachte wijzigingen bij G.B. 1959 no. 85, G.B. 1960 no. 89, G.B. 1962 no. 120, G.B. 1962 no. 186, G.B. 1963 no. 95, G.B. 1963 no.101, G.B. 1965 no. 39, G.B. 1965 no. 67, G.B. 1965 no. 120, G.B. 1970 no. 79, G.B. 1970 no. 133, G.B. 1971 no. 150, G.B. 1973 no. 20, G.B. 1974 no. 53, S.B. 1977 no. 29, S.B. 1980 no. 48, S.B. 1981 no. 13, S.B. 1981 no. 27, S.B. 1981 no. 152, S.B. 1984 no. 101, S.B. 1985 no. 4, S.B. 1989 no. 31, S.B. 1997 no. 36, S.B. 2000 no. 68, S.B. 2005 no. 17. § 1 ALGEMENE BEPALINGEN VERKLARING DER UITDRUKKINGEN
