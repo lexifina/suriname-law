@@ -2,11 +2,11 @@
 
 WET van 17 mei 1935, houdende vaststelling van de Surinaamse Faillissementswet 1935 (G.B. 1935 no. 81), gelijk zij luidt na de daarin aangebrachte wijzigingen bij G.B. 1936 no. 108, G.B. 1936 no. 115, G.B. 1944 no. 42, G.B. 1947 no. 140, G.B. 1949 no. 47, G.B. 1963 no. 164, G.B. 1968 no. 63, S.B. 1981 no. 23, S.B. 1986 no. 82.
 
-Geconsolideerde tekst van De Nationale Assemblée (dna.sr), bijgewerkt tot en met G.B. 1935 no. 81.
+Geconsolideerde tekst van SRiS (sris.sr), bijgewerkt tot en met S.B. 1986 no. 82.
 
-Bron: https://www.dna.sr/media/ri1j2oy3/faillissementswet_1935.pdf (G.B. 1935 no. 81; tekstlaag van de PDF).
+Bron: https://www.sris.sr/wp-content/uploads/2018/11/faillissementswet_1935.pdf (G.B. 1935 no. 81; tekstlaag van de PDF).
 
-In werking: 2005-05-01 (as at 2005-05-01, the day De Nationale Assemblée made this consolidation (PDF creation date; dna.sr list "Geldende teksten t/m 2005"): the in-force day of G.B. 1935 no. 81 cannot be read (that act is not online with a text layer), and the sris.sr listing has no later amendment of this law up to that day).
+In werking: 2018-11-02 (as at 2018-11-02, the day SRiS posted this consolidation on sris.sr: the in-force day of S.B. 1986 no. 82 cannot be read (that act is not online with a text layer), and the sris.sr listing has no later amendment of this law up to that day).
 
 | Bestand | Artikel |
 | --- | --- |
