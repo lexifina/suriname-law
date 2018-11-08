@@ -2,11 +2,11 @@
 
 WET van 7 oktober 1970, tot regeling van de Dienstplicht in Suriname. (Dienstplichtwet) (G.B. 1970 no. 98), gelijk zij luidt na de daarin aangebrachte wijzigingen bij G.B. 1972 no. 46, G.B. 1974 no. 76, G.B. 1975 no. 75.
 
-Geconsolideerde tekst van De Nationale Assemblée (dna.sr), bijgewerkt tot en met G.B. 1970 no. 98.
+Geconsolideerde tekst van SRiS (sris.sr), bijgewerkt tot en met G.B. 1975 no. 75.
 
-Bron: https://www.dna.sr/media/rkmfq2e1/dienstplichtwet.pdf (G.B. 1970 no. 98; tekstlaag van de PDF).
+Bron: https://www.sris.sr/wp-content/uploads/2018/11/dienstplichtwet-1.pdf (G.B. 1970 no. 98; tekstlaag van de PDF).
 
-In werking: 2005-05-01 (as at 2005-05-01, the day De Nationale Assemblée made this consolidation (PDF creation date; dna.sr list "Geldende teksten t/m 2005"): the in-force day of G.B. 1970 no. 98 cannot be read (that act is not online with a text layer), and the sris.sr listing has no later amendment of this law up to that day).
+In werking: 2018-11-08 (as at 2018-11-08, the day SRiS posted this consolidation on sris.sr: the in-force day of G.B. 1975 no. 75 cannot be read (that act is not online with a text layer), and the sris.sr listing has no later amendment of this law up to that day).
 
 | Bestand | Artikel |
 | --- | --- |
