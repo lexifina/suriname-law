@@ -2,11 +2,11 @@
 
 WET van 4 september 1868 no. 17, houdende Algemene Bepalingen der Wetgeving van Suriname (G.B. 1868 no. 14), gelijk zij luidt na de daarin aangebrachte wijzigingen bij G.B. 1893 no. 35, G.B. 1914 no. 32, G.B. 1918 no. 28, S.B. 1975 no. 171.
 
-Geconsolideerde tekst van De Nationale Assemblée (dna.sr), bijgewerkt tot en met G.B. 1868 no. 14.
+Geconsolideerde tekst van SRiS (sris.sr), bijgewerkt tot en met S.B. 1975 no. 171.
 
-Bron: https://www.dna.sr/media/frtc5hy3/wet_algemene_bepalingen.pdf (G.B. 1868 no. 14; tekstlaag van de PDF).
+Bron: https://www.sris.sr/wp-content/uploads/2019/09/wet-algemene-bepalingen.pdf (G.B. 1868 no. 14; tekstlaag van de PDF).
 
-In werking: 2005-05-01 (as at 2005-05-01, the day De Nationale Assemblée made this consolidation (PDF creation date; dna.sr list "Geldende teksten t/m 2005"): the in-force day of G.B. 1868 no. 14 cannot be read (that act is not online with a text layer), and the sris.sr listing has no later amendment of this law up to that day).
+In werking: 2019-09-19 (as at 2019-09-19, the day SRiS posted this consolidation on sris.sr: the in-force day of S.B. 1975 no. 171 cannot be read (that act is not online with a text layer), and the sris.sr listing has no later amendment of this law up to that day).
 
 | Bestand | Artikel |
 | --- | --- |
