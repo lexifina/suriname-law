@@ -1,0 +1,16 @@
+# Besluit Waarborgsom Politieke Organisaties
+
+STAATSBESLUIT van 13 februari 2020, ter ultvoering van artikel 31 lid 5 van de Kiesregeling (Besluit Waarborgsom Politieke Organisaties).
+
+Bron: https://www.sris.sr/wp-content/uploads/2025/02/SB-2020-38.pdf (S.B. 2020 no. 38; tekstlaag van de uitgever (OCR van de uitgever, niet gecorrigeerd)).
+
+In werking: 2020-02-14 (day after afkondiging (own text)).
+
+| Bestand | Artikel |
+| --- | --- |
+| [art-0001](art-0001.md) | Artikel 1 |
+| [art-0002](art-0002.md) | Artikel 2 |
+| [art-0003](art-0003.md) | Artikel 3 |
+| [art-0004](art-0004.md) | Artikel 4 |
+| [art-0005](art-0005.md) | Artikel 5 |
+| [art-0006](art-0006.md) | Artikel 6 |
