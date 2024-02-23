@@ -1,0 +1,9 @@
+# Artikel II
+
+1. Dit Staatsbesluit wordt in het Staatsblad van de Republiek Suriname afgekondigd.
+
+2. Het treedt in werking met ingang van de dag volgende op die van zijn afkondiging.
+
+3. De Minister van Buitenlandse Zaken, International Business en Internationale Samenwerking is belast met de uitvoering van dit Staatsbesluit. Paramaribo, de 22ste januari 2024 ALBERT R. RAMDIN Uigegeven te Paramaribo, de 22ste februari 2024 De Minister van Binnenlandse Zaken BRONTO S.G. SOMOHARDJO
+
+STAATSBESLUIT van 22 januari 2024, houdende nadere wijziging van het Staatsbesluit van 29 mei 1997, ter uitvoering van artikel 3 lid 1 van deWet Heffing Kanselarijrechten (S.B. 1997 no. 32, zoals laatstelijk gewijzigd bij S.B. 2022 no. 68). NOTA VAN TOELICHTING Ingevolge het Staatsbesluit van 1 juli 2022, houdende nadere wijziging van het Staatsbesluit van 29 mei 1997, ter uitvoering van artikel 3 lid 1 van de Wet Heffing Kanselarijrechten (S.B. 1992 no. 4) (S.B. 1997 no. 32, zoals laatstelijk gewijzigd bij S.B. 2022 no.68) is ook vastgelegd het te hanteren tarief als gevolg van het unilateraal afschaffen van de visumplicht en daardoor het visumvrij reizen wordt vergemakkelijkt. Het te heffen tarief voor de Entry Fee dat was vastgesteld op $25 (Vijf en Twintig Amerikaanse Dollar) om € 25 (Vijf en Twintig Euro), welk tarief ook is opgenomen in de “Beschikking van de Minister van Buitenlandse Zaken, International Business en Internationale Samenwerking van 24 juni 2022 no. 5439/22, houdende nadere wijziging van de Visum-Instruktie 1983 (S.B. 1983 no. 68, zoals laatstelijk gewijzigd bij S.B. 2021 no. 141) (S.B. 2022 no. 65)” wordt bij dit Staatsbesluit, verhoogd naar $ 50 (Vijftig Amerikaanse Dollar) en € 50 (Vijftig Euro). Ook de oude tarieven die golden bij respectievelijk de aanvraag/afgifte, verlenging en/of het in ongerede raken van het PSA document, worden middels dit Staatsbesluit gewijzigd. Paramaribo, 22 januari 2024 CHANDRIKAPERSAD SANTOKHI
