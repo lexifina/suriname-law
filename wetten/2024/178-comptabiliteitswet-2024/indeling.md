@@ -1,0 +1,29 @@
+# Indeling
+
+- HOOFDSTUK II. DE BEGROTING VAN DE STAAT
+- Paragraaf 1. Begrotingsstrategie en -beleid
+- Paragraaf 2.1. Inrichting van de begroting
+- Paragraaf 3. Geheime uitgaven en noodreserve
+- Paragraaf 4. Het tijdschema van de begroting
+- Paragraaf 5. Het wijzigen van de begroting
+- Paragraaf 5.2. Suppletoire begroting
+- Paragraaf 6. Nadere regelgeving
+- HOOFDSTUK III. HET BEGROTINGSBEHEER EN DE BELEIDSUITVOERING
+- Paragraaf 1 Het begrotingsbeleid en begrotingsbeheer
+- Paragraaf 2. De bedrijfsvoering
+- Paragraaf 3.1 Het financieel beheer
+- Paragraaf 3.2. Het materieelbeheer
+- Paragraaf 3.3 Het begrotingsbeheer
+- Paragraaf 3.4 Het audit comité
+- Paragraaf 3.5 Het beheer door staatsorganen
+- Paragraaf 3.6 De administraties van de Staat
+- HOOFDSTUK IV. HET TOEZICHT VAN DE MINISTER
+- HOOFDSTUK V. HET LIQUIDE MIDDELENVERKEER EN DE FINANCIERING
+- HOOFDSTUK VI. DE VERANTWOORDING VAN DE STAAT
+- Paragraaf 1. Algemeen
+- Paragraaf 2. Jaarverslag, financiële verslaglegging
+- HOOFDSTUK VII. DE ACCOUNTANTSCONTROLE EN HET ONDERZOEK VAN
+- Paragraaf 2. Onderzoek van de Rekenkamer
+- HOOFDSTUK VIII HANDHAVING
+- HOOFDSTUK IX. COMPTABELE NOODWETGEVING
+- HOOFDSTUK X. OVERGANG- EN SLOTBEPALINGEN
