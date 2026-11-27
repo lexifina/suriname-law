@@ -9,6 +9,9 @@ This file is written by the build on 2026-10-29, the day the source data was ret
 | De Nationale Assemblee, Surinaamse wetten | <https://www.dna.sr/wetgeving/surinaamse-wetten/> | 2026-10-28 | Official legislative text; no licence stated |
 | Surinaams Rechtsinformatiesysteem (sris.sr) | <https://sris.sr/> | 2026-10-28 | Official Staatsblad text; no licence stated |
 | Government of Suriname (gov.sr) | <https://gov.sr/> | 2026-10-28 | Official text; no licence stated |
+| FAOLEX (FAO), secondary copies where no official text layer is online | <https://www.fao.org/faolex/> | 2026-11-27 | FAO terms: non-commercial reuse with acknowledgement |
+| CARICOM Secretariat, treaties and protocols (`caricom/`) | <https://caricom.org/treaties/> | 2026-11-27 | Treaty text; no licence stated |
+| Government of Suriname, ministries' Staatsblad PDFs (`/wp-json/wp/v2/media`) | <https://gov.sr/> | 2026-11-27 | Official text; no licence stated |
 | Surinaams Rechtsinformatiesysteem (sris.sr) | <https://www.sris.sr/> | 2026-10-29 | Official Staatsblad text; no licence stated |
 | Surinaams Rechtsinformatiesysteem (sris.sr) | <https://www.sris.sr/> | 2026-10-29 | Official Staatsblad text; no licence stated |
 | Surinaams Rechtsinformatiesysteem (sris.sr) | <https://www.sris.sr/> | 2026-10-29 | Official Staatsblad text; no licence stated |

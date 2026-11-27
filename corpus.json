@@ -23,6 +23,9 @@
   },
   "sources": [
     "https://www.sris.sr",
-    "https://www.dna.sr"
+    "https://www.dna.sr",
+    "https://gov.sr",
+    "https://www.fao.org/faolex/",
+    "https://caricom.org/treaties/"
   ]
 }

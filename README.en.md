@@ -11,9 +11,9 @@ The law of Suriname as a git history: one file per article, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Suriname's national law, which global-law reads at `suriname/national/acts/`.
 
-**What is in it now:** 8 acts with 11 versions: the Grondwet (the Constitution) in 3 versions, from the 1992 consolidation to today's official text (S.B. 2025 no. 15); the new Burgerlijk Wetboek (Civil Code, Books 1 to 8) and Wetboek van Burgerlijke Rechtsvordering (Code of Civil Procedure) of 2024, in force since 1 May 2025; today's official text of the Kiesregeling (electoral law); and four acts of 2024-2025 as enacted: the Algemene termijnenwet, the Handelsregisterwet, the Wet Kinderombudspersoon and the Wet Spaar- en Stabilisatie Fonds Suriname 2024 (2 versions, the second its correction by S.B. 2025 no. 103). [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions.
+**What is in it now:** the Grondwet; 6 codes (the Civil Code and Code of Civil Procedure of 2024, the Wetboek van Strafrecht as re-enacted in 2015, the Wetboek van Strafvordering, the Wetboek van Koophandel and the military codes); and 261 wetten and 172 besluiten from the Staatsblad, as enacted or as consolidated by De Nationale Assemblée and SRiS: 446 versions in all. [`STRUCTURE.md`](STRUCTURE.md) gives the layout and the dating rules.
 
-Each act is a folder, one file per article: `grondwet/art-061.md` is Article 61 of the Grondwet (the National Assembly and how it is elected); the Burgerlijk Wetboek numbers each Book's articles on its own (`burgerlijk-wetboek/boek-6-art-0162.md` is art. 6:162, the tort article). Headings are kept apart, in the `indeling.md` files, and each folder's `README.md` lists every article.
+Each act is a folder, one file per article: `grondwet/art-061.md` is Article 61 of the Grondwet (the National Assembly and how it is elected); the Burgerlijk Wetboek numbers each Book's articles on its own (`wetboeken/burgerlijk-wetboek/boek-6/art-0162.md` is art. 6:162, the tort article). Headings are kept apart, in the `indeling.md` files, and each folder's `README.md` lists every article.
 
 The text is in Dutch, the official language of Suriname, as the Staatsblad prints it. An English translation is not part of this record.
 
@@ -66,9 +66,9 @@ A change is credited to a law only when the official consolidation's footnote na
 ## What it does not show
 
 - **The Grondwet of 1987 as enacted, and the 1992 amendment as a change.** Neither S.B. 1987 no. 116 nor S.B. 1992 no. 38 is online in any official copy found, so the history starts with the 1992 consolidation.
-- **The Wetboek van Strafrecht, and the old Civil Code and Code of Civil Procedure before 2025.** Their later amending acts are not all online with a text layer (most are scans), and this record uses no OCR; Boek 7A of the new Civil Code, which would have to be rebuilt on the old code, is left out too.
+- **Changes after the last consolidated text.** The Wetboek van Strafrecht is here as re-enacted in 2015 (S.B. 2015 no. 44), the Wetboek van Strafvordering and other laws as De Nationale Assemblée or SRiS consolidated them; later amending acts are filed as acts of their own in `wetten/` and are not worked into the text they amend. Amending acts online only as scans without a text layer are not included: this record runs no OCR of its own. Boek 7A of the new Civil Code is left out.
 - **Earlier versions of the Kiesregeling.** The 2019 and 2023 amending acts are scans, and the 2024 and 2025 ones give only their changes.
-- **Other acts.** Acts on sris.sr whose PDFs carry only a scanner's text layer (such as the Comptabiliteitswet 2024) are not built; court rulings and bills are not here.
+- **Other acts.** Acts whose PDF is a scan without a text layer, and acts whose commencement is left to a later decision, are not included. Where the PDF is a scan carrying the publisher's text layer, that text is taken uncorrected (`Text-source: publisher OCR`). Court rulings are in a separate repository; bills are not here.
 - **Footnotes and the memorie van toelichting** are not in the text; the footnotes are used only to credit laws.
 
 ## Sources
