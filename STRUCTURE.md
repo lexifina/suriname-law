@@ -6,6 +6,7 @@
 | `wetboeken/<wetboek>/` | De wetboeken: `burgerlijk-wetboek/` (2024, één map per Boek: `boek-6/art-0162.md` is art. 6:162), `wetboek-van-burgerlijke-rechtsvordering/`, `wetboek-van-strafrecht/`, `wetboek-van-strafvordering/`, `wetboek-van-koophandel/`, `wetboek-van-militair-strafrecht/`, `wetboek-militaire-strafrechtspleging/`, `burgerlijk-wetboek-1860/` (het oude BW, vervallen op 1 mei 2025) |
 | `wetten/<jaar>/<nr>-<onderwerp>/` | Een wet, naar jaar en nummer van het Staatsblad waarin zij staat, bv. `wetten/2026/023-wet-arbeidsadviescollege-wijziging/`; Gouvernementsblad-nummers (tot 1975) met `gb-`, bv. `wetten/1963/gb-163-arbeidswet-1963/` |
 | `besluiten/<jaar>/<nr>-<onderwerp>/` | Staatsbesluiten, besluiten, beschikkingen en resoluties, op dezelfde wijze |
+| `caricom/<jaar>-<onderwerp>/` | Verdragen en protocollen van de Caribische Gemeenschap (CARICOM), Engelse tekst van caricom.org, één bestand per artikel; gedateerd op de dag van inwerkingtreding ("Entry into Force") die de verdragspagina geeft |
 
 Elke map heeft één bestand per artikel (`art-0012.md` is artikel 12, `art-0012a.md` artikel 12a, `art-II.md` artikel
 II van een wijzigingswet), `indeling.md` met de opschriften (hoofdstukken, afdelingen, paragrafen) en een `README.md`
@@ -23,7 +24,11 @@ trailer; `In-force-basis:` says where that day comes from:
 - no closing article: the day of afkondiging (Grondwet art. 80 lid 1; Wet Algemene Bepalingen art. 1);
 - an SRiS consolidation ("bijgewerkt t/m S.B. Y no. N"): the day the last amending act it names took effect, read from
   that act's own Staatsblad PDF; credited to SRiS;
+- a CARICOM instrument: the "Entry into Force" day on its caricom.org treaty page;
 - commencement left to a later decision (staatsbesluit, resolutie), or no readable date: held, not committed.
+
+Texts come from sris.sr, dna.sr and gov.sr (official); where none of them has a text layer for an act, a FAOLEX copy
+is used and tagged `Source-status: secondary copy (FAOLEX, ...)`.
 
 Before 1970, which git cannot store, a commit is dated 1 January 1970 (a second after the one before it), with the
 real day in its subject and In-force trailer. No date in this repository is the day we downloaded anything.

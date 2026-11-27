@@ -11,9 +11,9 @@ Het recht van Suriname als git-geschiedenis: één bestand per artikel, één co
 
 Onderdeel van [lexifina/global-law](https://github.com/lexifina/global-law), één git-geschiedenis voor het recht van alle landen: dit is het nationale recht van Suriname, dat global-law leest onder `suriname/national/acts/`.
 
-**Wat er nu in staat:** 8 wetten met 11 versies: de Grondwet in 3 versies, van de geconsolideerde tekst van 1992 tot de thans geldende officiële tekst (S.B. 2025 no. 15); het nieuwe Burgerlijk Wetboek (Boeken 1 tot en met 8) en het Wetboek van Burgerlijke Rechtsvordering van 2024, in werking sinds 1 mei 2025; de thans geldende officiële tekst van de Kiesregeling; en vier wetten van 2024-2025 zoals vastgesteld: de Algemene termijnenwet, de Handelsregisterwet, de Wet Kinderombudspersoon en de Wet Spaar- en Stabilisatie Fonds Suriname 2024 (2 versies, de tweede de verbetering ervan bij S.B. 2025 no. 103). [`REPRODUCE.md`](REPRODUCE.md) somt elke wet met haar versies op.
+**Wat er nu in staat:** de Grondwet; 6 wetboeken (het Burgerlijk Wetboek en het Wetboek van Burgerlijke Rechtsvordering van 2024, het Wetboek van Strafrecht zoals opnieuw vastgesteld in 2015, het Wetboek van Strafvordering, het Wetboek van Koophandel en de militaire wetboeken); en 261 wetten en 172 besluiten uit het Staatsblad, zoals vastgesteld of zoals geconsolideerd door De Nationale Assemblée en SRiS: 446 versies in totaal. [`STRUCTURE.md`](STRUCTURE.md) geeft de indeling en de dateringsregels.
 
-Elke wet is een map, met één bestand per artikel: `grondwet/art-061.md` is artikel 61 van de Grondwet (De Nationale Assemblée en de wijze waarop zij wordt gekozen); het Burgerlijk Wetboek nummert de artikelen per Boek afzonderlijk (`burgerlijk-wetboek/boek-6-art-0162.md` is art. 6:162, het artikel over de onrechtmatige daad). Opschriften worden apart bewaard, in de bestanden `indeling.md`, en de `README.md` van elke map somt alle artikelen op.
+Elke wet is een map, met één bestand per artikel: `grondwet/art-061.md` is artikel 61 van de Grondwet (De Nationale Assemblée en de wijze waarop zij wordt gekozen); het Burgerlijk Wetboek nummert de artikelen per Boek afzonderlijk (`wetboeken/burgerlijk-wetboek/boek-6/art-0162.md` is art. 6:162, het artikel over de onrechtmatige daad). Opschriften worden apart bewaard, in de bestanden `indeling.md`, en de `README.md` van elke map somt alle artikelen op.
 
 De tekst is in het Nederlands, de officiële taal van Suriname, zoals het Staatsblad die afdrukt. Een Engelse vertaling maakt geen deel uit van dit bestand.
 
@@ -66,9 +66,9 @@ Een wijziging wordt alleen aan een wet toegeschreven wanneer de voetnoot van de 
 ## Wat het niet laat zien
 
 - **De Grondwet van 1987 zoals vastgesteld, en de wijziging van 1992 als wijziging.** S.B. 1987 no. 116 noch S.B. 1992 no. 38 staat online in enig gevonden officieel exemplaar, zodat de geschiedenis begint met de geconsolideerde tekst van 1992.
-- **Het Wetboek van Strafrecht, en het oude Burgerlijk Wetboek en Wetboek van Burgerlijke Rechtsvordering vóór 2025.** Hun latere wijzigingswetten staan niet allemaal online met een tekstlaag (de meeste zijn scans), en dit bestand gebruikt geen OCR; Boek 7A van het nieuwe Burgerlijk Wetboek, dat op het oude wetboek zou moeten worden opgebouwd, is ook weggelaten.
+- **Wijzigingen na de laatste geconsolideerde tekst.** Het Wetboek van Strafrecht staat erin zoals het in 2015 opnieuw werd vastgesteld (S.B. 2015 no. 44), het Wetboek van Strafvordering en andere wetten zoals De Nationale Assemblée of SRiS ze consolideerde; latere wijzigingswetten staan als eigen wet in `wetten/` en zijn niet in de gewijzigde tekst verwerkt. Wijzigingswetten die alleen als scan zonder tekstlaag online staan, zijn niet opgenomen: dit bestand gebruikt geen eigen OCR. Boek 7A van het nieuwe Burgerlijk Wetboek is weggelaten.
 - **Eerdere versies van de Kiesregeling.** De wijzigingswetten van 2019 en 2023 zijn scans, en die van 2024 en 2025 geven alleen hun wijzigingen.
-- **Andere wetten.** Wetten op sris.sr waarvan de pdf's alleen de tekstlaag van een scanner hebben (zoals de Comptabiliteitswet 2024), zijn niet opgebouwd; rechterlijke uitspraken en wetsontwerpen staan er niet in.
+- **Andere wetten.** Wetten waarvan de pdf een scan zonder tekstlaag is, en wetten waarvan de dag van inwerkingtreding aan een later besluit is overgelaten, zijn niet opgenomen. Waar de pdf een scan met de tekstlaag van de uitgever is, is die tekst ongecorrigeerd overgenomen (`Text-source: publisher OCR`). Rechterlijke uitspraken staan in een aparte repository; wetsontwerpen staan er niet in.
 - **Voetnoten en de memorie van toelichting** staan niet in de tekst; de voetnoten worden alleen gebruikt om wijzigingen aan wetten toe te schrijven.
 
 ## Bronnen
