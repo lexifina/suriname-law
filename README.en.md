@@ -11,7 +11,7 @@ The law of Suriname as a git history: one file per article, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Suriname's national law, which global-law reads at `suriname/national/acts/`.
 
-**What is in it now:** the Grondwet; 6 codes (the Civil Code and Code of Civil Procedure of 2024, the Wetboek van Strafrecht as re-enacted in 2015, the Wetboek van Strafvordering, the Wetboek van Koophandel and the military codes); and 261 wetten and 172 besluiten from the Staatsblad, as enacted or as consolidated by De Nationale Assemblée and SRiS: 446 versions in all. [`STRUCTURE.md`](STRUCTURE.md) gives the layout and the dating rules.
+**What is in it now:** the Grondwet; 6 codes (the Civil Code and Code of Civil Procedure of 2024, the Wetboek van Strafrecht as re-enacted in 2015, the Wetboek van Strafvordering, the Wetboek van Koophandel and the military codes); and 314 wetten and 202 besluiten from the Staatsblad, as enacted or as consolidated by De Nationale Assemblée and SRiS: 537 versions in all. [`STRUCTURE.md`](STRUCTURE.md) gives the layout and the dating rules.
 
 Each act is a folder, one file per article: `grondwet/art-061.md` is Article 61 of the Grondwet (the National Assembly and how it is elected); the Burgerlijk Wetboek numbers each Book's articles on its own (`wetboeken/burgerlijk-wetboek/boek-6/art-0162.md` is art. 6:162, the tort article). Headings are kept apart, in the `indeling.md` files, and each folder's `README.md` lists every article.
 
