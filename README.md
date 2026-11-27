@@ -11,7 +11,7 @@ Het recht van Suriname als git-geschiedenis: één bestand per artikel, één co
 
 Onderdeel van [lexifina/global-law](https://github.com/lexifina/global-law), één git-geschiedenis voor het recht van alle landen: dit is het nationale recht van Suriname, dat global-law leest onder `suriname/national/acts/`.
 
-**Wat er nu in staat:** de Grondwet; 6 wetboeken (het Burgerlijk Wetboek en het Wetboek van Burgerlijke Rechtsvordering van 2024, het Wetboek van Strafrecht zoals opnieuw vastgesteld in 2015, het Wetboek van Strafvordering, het Wetboek van Koophandel en de militaire wetboeken); en 261 wetten en 172 besluiten uit het Staatsblad, zoals vastgesteld of zoals geconsolideerd door De Nationale Assemblée en SRiS: 446 versies in totaal. [`STRUCTURE.md`](STRUCTURE.md) geeft de indeling en de dateringsregels.
+**Wat er nu in staat:** de Grondwet; 6 wetboeken (het Burgerlijk Wetboek en het Wetboek van Burgerlijke Rechtsvordering van 2024, het Wetboek van Strafrecht zoals opnieuw vastgesteld in 2015, het Wetboek van Strafvordering, het Wetboek van Koophandel en de militaire wetboeken); en 314 wetten en 202 besluiten uit het Staatsblad, zoals vastgesteld of zoals geconsolideerd door De Nationale Assemblée en SRiS: 537 versies in totaal. [`STRUCTURE.md`](STRUCTURE.md) geeft de indeling en de dateringsregels.
 
 Elke wet is een map, met één bestand per artikel: `grondwet/art-061.md` is artikel 61 van de Grondwet (De Nationale Assemblée en de wijze waarop zij wordt gekozen); het Burgerlijk Wetboek nummert de artikelen per Boek afzonderlijk (`wetboeken/burgerlijk-wetboek/boek-6/art-0162.md` is art. 6:162, het artikel over de onrechtmatige daad). Opschriften worden apart bewaard, in de bestanden `indeling.md`, en de `README.md` van elke map somt alle artikelen op.
 
