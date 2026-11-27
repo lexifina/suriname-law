@@ -1,0 +1,28 @@
+{
+  "corpus": "sr/national/acts",
+  "name": "Suriname law: the Grondwet, the wetboeken and the wetten and besluiten of Suriname from the Staatsblad, as published on sris.sr and dna.sr",
+  "label": "Suriname",
+  "language": "nl",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Enacted",
+      "Published",
+      "Source",
+      "Kind"
+    ],
+    "time": "12:00 America/Paramaribo (UTC-3)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the Staatsblad act (e.g. \"S.B. 2026 no. 23\") for a text as enacted or a change it made; \"Surinaams Rechtsinformatiesysteem (SRiS, sris.sr)\" for an SRiS consolidation",
+  "citation": {
+    "file": "((?:wetboeken/[^/]+)|(?:wetten/[0-9]{4}/[^/]+)|(?:besluiten/[0-9]{4}/[^/]+)|grondwet)/(?:[^/]+/)?art-0*([0-9]+[a-z]*)\\.md",
+    "cites": "(^|[^0-9])(artikel|art\\.?) ?{n}\\b"
+  },
+  "sources": [
+    "https://www.sris.sr",
+    "https://www.dna.sr"
+  ]
+}
