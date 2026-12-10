@@ -137,15 +137,15 @@ A second build from the same corpus into an empty folder gave identical hashes f
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Opus 5.5 (claude-opus-5-5, Claude Code) researched the sources and wrote Lexifina's code. It viewed the 6 page images of S.B. 2023 no. 157 to identify the amending act and its commencement clause and to compare its wording of arts. 60, 61, 161 and 163 with S.B. 2025 no. 15 (one difference found and recorded in decisions, not applied); no legal text in this corpus was written, transcribed or OCRed by a model: all text comes from PDF text layers via PyMuPDF.
-- Claude Opus 5.5 (claude-opus-5-5, Claude Code) found the sources and wrote Lexifina's code. No legal text in these parts was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
-- Claude Opus 5.5 (claude-opus-5-5, Claude Code) found the sources and wrote Lexifina's code. No legal text in these parts was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
-- Claude Opus 5.5 (claude-opus-5-5, Claude Code) found the sources and wrote Lexifina's code. No legal text in these parts was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
-- Claude Opus 5.5 (claude-opus-5-5, Claude Code) chose these acts and wrote Lexifina's code, including the replay of the verbeterblad S.B. 2025 no. 103 from its printed instructions. No legal text was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
+- An AI model researched the sources and wrote Lexifina's code. It viewed the 6 page images of S.B. 2023 no. 157 to identify the amending act and its commencement clause and to compare its wording of arts. 60, 61, 161 and 163 with S.B. 2025 no. 15 (one difference found and recorded in decisions, not applied); no legal text in this corpus was written, transcribed or OCRed by a model: all text comes from PDF text layers via PyMuPDF.
+- An AI model found the sources and wrote Lexifina's code. No legal text in these parts was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
+- An AI model found the sources and wrote Lexifina's code. No legal text in these parts was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
+- An AI model found the sources and wrote Lexifina's code. No legal text in these parts was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
+- An AI model chose these acts and wrote Lexifina's code, including the replay of the verbeterblad S.B. 2025 no. 103 from its printed instructions. No legal text was written, transcribed or OCRed by a model: all text comes from the PDF text layers via PyMuPDF.
