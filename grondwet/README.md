@@ -192,3 +192,5 @@ Grondwet · 3 versions, from 1992-04-08 (latest in force: 2025-02-07) · <https:
 | Artikel 186 | [art-186.md](art-186.md) | 0 |  |
 | Indeling (hoofdstukken en afdelingen) | [indeling.md](indeling.md) | 0 |  |
 | Preambule | [preambule.md](preambule.md) | 0 |  |
+
+notes.json: the amendment notes of the official consolidation (De Nationale Assemblee, S.B. 1987 no. 116 as amended by S.B. 1992 no. 38) and Artikel 182 marked spent; see tools/constitution/append.py.
